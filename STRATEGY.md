@@ -76,3 +76,4 @@ Every step is either a safe reduction (leaf taking, component splitting),
 an exhaustive case split (include versus exclude), a provably safe prune,
 or a cached exact value. Nothing is approximated or randomised, so the
 reported sizes are the true minima for every graph in the batch.
+# validation
